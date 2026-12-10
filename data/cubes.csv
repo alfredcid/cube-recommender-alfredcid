@@ -1,0 +1,5 @@
+cube_id,name,brand,maglev,core_magnets,uv_coated,weight_g,price_usd,retailer,price_date,source_url
+1,WeiLong WR M V10 20M Ball-Core MagLev UV,MoYu,1,0,1,,32.99,The Cubicle,2026-11-05,https://www.thecubicle.com/products/moyu-weilong-wrm-v10-3x3-20-core-magnetic-ball-core-uv
+2,GAN V100 Leap,GAN,0,1,0,62,29.99,The Cubicle,2026-11-05,https://www.thecubicle.com/products/gan-v100-leap-3x3-2026-year-of-the-horse-edition
+3,GAN V100 MagLev,GAN,1,1,0,64,34.95,SpeedCubeShop,2026-11-05,https://speedcubeshop.com/products/gan-v100-3x3-magnetic-maglev-core-magnets
+4,GAN V100 MagLev UV,GAN,1,1,1,64,39.95,SpeedCubeShop,2026-11-05,https://speedcubeshop.com/products/gan-v100-3x3-magnetic-maglev-core-magnets-uv-coated
