@@ -5,9 +5,17 @@ cube_id,name,brand,maglev,core_magnets,uv_coated,weight_g,price_usd,retailer,pri
 4,GAN V100 MagLev UV,GAN,1,1,1,64,39.99,The Cubicle,2026-12-14,https://www.thecubicle.com/products/gan-v100-maglev-uv-3x3
 5,RS3 M V5 SE (8-Magnet Ball-Core + MagLev + UV),MoYu,1,1,1,,27.99,The Cubicle,2026-12-14,https://www.thecubicle.com/products/moyu-rs3-m-v5-se-3x3-8-magnet-ball-core-maglev-uv
 6,RS3 M V5 (Ball Core UV + Robot Cube Stand),MoYu,0,,1,,24.99,The Cubicle,2026-12-14,https://www.thecubicle.com/products/moyu-rs3-m-v5-3x3-ball-core-uv-robot-cube-stand
-7,RS3 M V5 (Standard),MoYu,0,0,0,,8.99,The Cubicle,2026-12-14,https://www.thecubicle.com/products/moyu-rs3-m-v5-3x3-standard
+7,RS3 M V5 (Spring Tension),MoYu,0,0,0,,9.99,The Cubicle,2026-12-15,https://www.thecubicle.com/products/moyu-rs3-m-v5-3x3-spring-tension
 8,Super RS3 M 2022 Ball-Core (Magnetic Core + MagLev) [sale],MoYu,1,1,,,14.99,The Cubicle,2026-12-14,https://www.thecubicle.com/products/moyu-super-rs3-m-2022-3x3-ball-core-magnetic-core-maglev
 9,GuHong Pro+ 55mm (MagLev),DaYan,1,1,,,18.99,The Cubicle,2026-12-14,https://www.thecubicle.com/products/dayan-guhong-pro-3x3-55mm-maglev
 10,Tornado V3 M Flagship (Magnetic Core) [sale],X-Man Design,0,1,,,26.99,The Cubicle,2026-12-14,https://www.thecubicle.com/products/x-man-tornado-v3-m-magnetic-core
 11,WeiLong V11 (20-Magnet Ball-Core + MagLev + UV),MoYu,1,1,1,,49.99,The Cubicle,2026-12-14,https://www.thecubicle.com/products/moyu-weilong-v11-3x3-20-magnet-ball-core-maglev-uv
 12,GAN16 MagLev MAX UV,GAN,1,,1,,84.99,The Cubicle,2026-12-14,https://www.thecubicle.com/products/gan16-maglev-max-uv-3x3
+
+13,Swift Block Super MagLev UV,Swift Block,1,1,1,71,23.99,The Cubicle,2026-12-15,https://www.thecubicle.com/products/swift-block-super-maglev-uv-3x3
+14,Swift Block Super MagLev Frosted,Swift Block,1,,0,,19.99,The Cubicle,2026-12-15,https://www.thecubicle.com/products/swift-block-super-maglev-frosted-3x3
+15,Swift Block Super MagLev UV (20-Magnet Ball-Core Pro Shop Deluxe),Swift Block,1,1,1,,53.99,The Cubicle,2026-12-15,https://www.thecubicle.com/products/swift-super-maglev-uv-3x3-lbl-mod-pro-shop-se
+16,WeiLong Ferrocore V2 (Frosted),MoYu,0,1,0,,54.99,The Cubicle,2026-12-15,https://www.thecubicle.com/products/moyu-weilong-ferrocore-v2-3x3
+17,WeiLong Ferrocore V2 (UV Coated),MoYu,0,1,1,,59.99,The Cubicle,2026-12-15,https://www.thecubicle.com/products/moyu-weilong-ferrocore-v2-3x3-uv-coated
+18,GAN17 MagDrive UV,GAN,1,1,1,,84.99,The Cubicle,2026-12-15,https://www.thecubicle.com/products/gan17-magdrive-uv-3x3
+19,MFG G3 (20-Magnet Large Ball-Core + MagLev + UV),QiYi,1,1,1,,69.99,The Cubicle,2026-12-15,https://www.thecubicle.com/products/mfg-g3-3x3-20-magnet-large-ball-core-maglev-uv

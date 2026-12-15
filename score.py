@@ -15,8 +15,8 @@ PROFILE = {
     "budget_max": 30.0,
     "must_have": ["maglev", "core_magnets"],
     "priorities": ["value", "performance", "durability"],  # most important first
-    "avg_seconds": 15.0,    # your current average of 12 (adjust)
-    "goal_seconds": 10.0,   # where you want to get to (adjust)
+    "avg_seconds": 18.0,    # your current average of 12 (adjust)
+    "goal_seconds": 15.0,   # where you want to get to (adjust)
 }
 
 
@@ -59,7 +59,7 @@ def evidence_table(reviews):
 def confidence(row):
     if row["n_independent"] >= 2 and row["n_sources"] >= 5:
         return "high"
-    if row["n_independent"] >= 1 or row["n_sources"] >= 3:
+    if row["n_independent"] >= 1 and row["n_sources"] >= 3:
         return "medium"
     return "low"
 
