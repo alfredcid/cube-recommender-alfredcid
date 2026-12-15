@@ -1,0 +1,7 @@
+usage_id,person_id,cuber_name,cube_name,cube_id,evidence_type,detail,source_url,date_checked,notes
+1,2012PARK03,Max Park,X-Man Tornado V3,,record_on_cube,3.13 single (world record at the time),https://www.speedsolving.com/wiki/index.php/History_of_World_Records/3x3x3,2026-12-14,Cube per Speedsolving wiki record history
+2,2012PARK03,Max Park,X-Man Tornado V4 Flagship,,stated_main,main setup per a 2024 retailer post,https://speedcubeshop.com/a/blog/which-cube-does-max-park-use-speedcubeshop,2026-12-14,Retailer blog and may be outdated
+3,2019WANY36,Yiheng Wang,MoYu Super WeiLong V2,,record_on_cube,3.08 single (world record at the time),https://www.speedsolving.com/wiki/index.php/History_of_World_Records/3x3x3,2026-12-14,Cube per Speedsolving wiki record history
+4,2019WANY36,Yiheng Wang,MoYu PB WR,,stated_main,main cube per a retailer blog,https://speedcubing.org/blogs/news/what-cube-does-yiheng-wang-use,2026-12-14,Retailer marketing post so low confidence
+5,2023GENG02,Xuanyi Geng,GAN16 MagLev MAX,,record_on_cube,2.51 single (world record Oct 2026),https://www.speedsolving.com/wiki/index.php/History_of_World_Records/3x3x3,2026-12-14,Wiki does not say frosted or UV so cube_id left blank
+6,2021ZAJD03,Teodor Zajder,GAN 12 MagLev,,record_on_cube,2.76 single (world record at the time),https://www.speedsolving.com/wiki/index.php/History_of_World_Records/3x3x3,2026-12-14,Cube per Speedsolving wiki record history
