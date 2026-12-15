@@ -2,8 +2,7 @@ import sqlite3
 import pandas as pd
 
 conn = sqlite3.connect("data/cubes.db")
-names = ["Max Park", "Yiheng Wang", "Xuanyi Geng", "Teodor Zajder",
-         "Tymon Kolasi", "Yang Pin Xiu"]
+names = ["Jesse Hartnett", "Phil Yu", "Luke Garrett"]
 
 for n in names:
     q = """
